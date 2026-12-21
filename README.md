@@ -156,8 +156,8 @@ under the supervision of **Dr.Ahmed Sayed **
 | Aya Sayed | [GitHub](https://github.com/14930) | [LinkedIn](https://www.linkedin.com/in/aya-sayed-bb6a80397) |
 | Mazen Mohamed | [GitHub](https://github.com/mazenElzeiny) | [LinkedIn](https://www.linkedin.com/in/mazenelzeiny) |
 | Maryam Moustafa | [GitHub](https://github.com/maryamkhalid-06) | [LinkedIn](https://www.linkedin.com/in/maryam-moustafa-653257378) |
-| Radwa Hamdy | [GitHub]((https://github.com/RadwaHa)) | [LinkedIn](https://www.linkedin.com/in/radwa-hamdy1) |
-| Yahya Ismail|[GitHub]((https://github.com/yahyaismail134 ) ) |[LinkedIn](https://www.linkedin.com/in/yahya-ismail-75325b204?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app) |
+| Radwa Hamdy | [GitHub](https://github.com/RadwaHa) | [LinkedIn](https://www.linkedin.com/in/radwa-hamdy1) |
+| Yahya Ismail | [GitHub](https://github.com/yahyaismail134) | [LinkedIn](https://www.linkedin.com/in/yahya-ismail-75325b204) |
 | Marvin Ehab | |  |
 
 ---
