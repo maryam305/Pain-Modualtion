@@ -1,0 +1,19 @@
+name: pain-modulation
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - fenics-dolfinx=0.11
+  - gmsh=4.12.1
+  - mpi4py
+  - petsc4py
+  - numpy
+  - scipy
+  - matplotlib
+  - pandas
+  - sympy
+  - salib
+  - pyvista
+  - reportlab
+  - ipykernel
+  - jupyterlab

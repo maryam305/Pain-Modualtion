@@ -1,0 +1,3 @@
+mass_matrix,mass_lumped_flag,nodes,triangles,area,h_mean_edge,h_max_edge,Nt,dt,uniform_control,J_baseline,J_uniform,gradient_relative_error,coordinates_identical_across_runs,cells_identical_across_runs,time_identical_across_runs
+consistent,False,346,622,0.8775,0.0573386419680324,0.07299558934140554,100,0.1,0.207031,6.601096866759745,0.7599153216703429,2.2288930441347025e-11,True,True,True
+lumped,True,346,622,0.8775,0.0573386419680324,0.07299558934140554,100,0.1,0.207031,6.208135489134721,0.7914866422431547,1.0229119101404351e-10,True,True,True

@@ -1,0 +1,17 @@
+metric,value
+baseline_cost_1d,26.552040120455498
+baseline_peak_1d,3.9987957071549007
+optimal_cost_1d,1.1451529481430067
+optimal_peak_1d,1.1559329706306636
+optimal_uT_1d,0.006293117135421562
+effort_1d,1.0676243697132815
+baseline_cost_3d_scaled,26.555702300217288
+baseline_peak_3d,4.0046796299157155
+optimal_cost_3d_scaled,1.145067152430198
+optimal_peak_3d,1.1594189677142508
+optimal_uT_3d,0.006304721000604649
+effort_3d_scaled,1.0676906228271887
+bar_exact_volume,0.0008999999999999998
+bar_mesh_volume,0.0009000000000000078
+1d_projected_gradient_relative,6.69061041650528e-08
+1d_optimizer,CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH

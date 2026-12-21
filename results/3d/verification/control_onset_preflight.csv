@@ -1,0 +1,4 @@
+dimension,activation_threshold,active_start,max_W_at_t0,max_W_first_active,peak_W
+1D reference,0.1,1.35,0.0,0.824280343426477,2.0
+2D archived,0.1,1.3,0.0,2.0,2.0
+3D archived h=0.17,0.1,0.0,0.2931778147101273,0.2931778147101273,2.0

@@ -1,0 +1,2 @@
+threshold,criterion,dose_lower_activity_side,uT_lower_activity_side,lambda_lower_activity_side,dose_high_activity_side,uT_high_activity_side,lambda_high_activity_side,unconstrained_dose,dose_fraction_interval,monotone_in_lambda_uT,monotone_in_lambda_dose_decreasing,both_bracket_optimizer_success,max_endpoint_pg_scaled
+0.05,"max_x u(x,T)",0.6575950843502032,0.04997412394016015,4.0375,0.6571271521814023,0.05014735218715856,4.05,1.0676233898331866,"[0.615504642,0.615942935]",True,True,True,3.2025356082321377e-06

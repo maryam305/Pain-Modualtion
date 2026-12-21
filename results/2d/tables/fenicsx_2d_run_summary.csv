@@ -1,0 +1,2 @@
+dataset,domain,domain_measure,nodes,time_steps,dt,T,cost_baseline,cost_optimal,peak_u_baseline,peak_u_optimal,u_optimal_T_max,total_dose_saved,optimizer_message
+fenicsx_spatial_control_result.npz,unit_square,1.0,81,100,0.1,10.0,6.292112424876266,0.11825021939346422,3.373402753594132,1.0482448232700667,0.0015214033192479993,0.2328997825304458,CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL

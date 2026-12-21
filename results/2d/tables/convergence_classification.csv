@@ -1,0 +1,13 @@
+shape,mass_matrix_type,metric_per_area,values_coarse_to_fine,observed_order,status
+regenerated_blob,consistent,J_baseline_consistent_per_area,8.245269278;8.218230189;8.149492309;8.141254216,not reported without a justified asymptotic limit,monotone; not yet stabilized
+regenerated_blob,consistent,J_opt_consistent_per_area,0.1828142417;0.183279819;0.1873741881;0.1896371041,not reported without a justified asymptotic limit,monotone; not yet stabilized
+regenerated_blob,consistent,dose_consistent_per_area,0.2876852121;0.2872315934;0.2866255166;0.2868828547,not reported without a justified asymptotic limit,non-monotone; not converged
+regenerated_blob,lumped,J_baseline_lumped_per_area,7.752753588;7.788112051;7.946374982;8.020370174,not reported without a justified asymptotic limit,monotone; not yet stabilized
+regenerated_blob,lumped,J_opt_lumped_per_area,0.1942613981;0.1936262251;0.192820705;0.1926854506,not reported without a justified asymptotic limit,monotone; not yet stabilized
+regenerated_blob,lumped,dose_lumped_per_area,0.2879627777;0.2875568418;0.2870058461;0.2873200918,not reported without a justified asymptotic limit,non-monotone; not converged
+L_shape_A_regenerated,consistent,J_baseline_consistent_per_area,7.724466912;7.699742297;7.675657385;7.655923661,not reported without a justified asymptotic limit,monotone; successive changes shrink
+L_shape_A_regenerated,consistent,J_opt_consistent_per_area,0.1563297135;0.1638383786;0.1670889101;0.1692918264,not reported without a justified asymptotic limit,monotone; successive changes shrink
+L_shape_A_regenerated,consistent,dose_consistent_per_area,0.2630260531;0.261027129;0.2603065269;0.2608362248,not reported without a justified asymptotic limit,non-monotone; not converged
+L_shape_A_regenerated,lumped,J_baseline_lumped_per_area,6.804173414;7.145516421;7.290861528;7.37208982,not reported without a justified asymptotic limit,monotone; successive changes shrink
+L_shape_A_regenerated,lumped,J_opt_lumped_per_area,0.1779110475;0.1773293093;0.176709317;0.1764110689,not reported without a justified asymptotic limit,monotone; not yet stabilized
+L_shape_A_regenerated,lumped,dose_lumped_per_area,0.2614710535;0.2614646313;0.2612796326;0.2613503698,not reported without a justified asymptotic limit,non-monotone; not converged

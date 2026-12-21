@@ -1,0 +1,5 @@
+method,objective,relative_projected_gradient,amplitude,iterations,Nt,dt,status
+spatial L-BFGS-B,0.04078315996345789,1.7165673306725125e-06,,200,40,0.25,CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH
+best global constant,0.33279768652575215,,0.13288778044795377,12,40,0.25,Solution found.
+best constant in W* footprint,0.10559612833485126,,0.4959754980616839,10,40,0.25,bounded scalar minimization
+forward-backward sweep,0.04081485396816614,,,764,40,0.25,converged
