@@ -1,0 +1,2 @@
+case,geometry,target_h,h_mean_edge,h_max_edge,nodes,cells,mesh_volume,exact_volume,volume_relative_error,Nt,dt,dolfinx_version,gmsh_version
+notched_cube_coarse_regenerated,unit cube with 0.35^3 corner notch,0.25,0.1991063023217822,0.35101951999567205,337,1059,0.9571249999999999,0.957125,1.1599561443125575e-16,not run,not run,0.11.0.post0,4.12.1

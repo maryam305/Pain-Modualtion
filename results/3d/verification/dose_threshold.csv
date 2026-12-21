@@ -1,0 +1,2 @@
+case,unconstrained_optimal_dose,dose_at_peak_above_0.5,dose_at_peak_at_most_0.5,dose_threshold_interval,uT_max_at_peak_above_0.5,uT_max_at_peak_at_most_0.5,lambda_low_uT_below_0.5,lambda_high_uT_above_0.5,criterion
+Lagrange-multiplier constrained-control threshold,0.03545390798375094,0.013230538813979507,0.013230868502182448,"[0.0132305388, 0.0132308685]",0.5002215431816043,0.49955607525072787,43.50830078125,43.5302734375,bracket max_x u(T)=0.5 using L-BFGS-B on J+lambda*integrated dose

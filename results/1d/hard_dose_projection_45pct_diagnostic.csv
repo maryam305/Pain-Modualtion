@@ -1,0 +1,2 @@
+procedure,budget_fraction_of_unconstrained_dose,dose_budget,dose_used,J,max_x_uT,iterations,iteration_limit,last_relative_cost_change,status,interpretation
+1D hard dose-projected forward-backward sweep,0.45,0.480430525424934,0.48043052542493214,3.177697339128885,0.23348600703218858,180,180,4.648406873855667e-05,NONCONVERGED,Do not use as a final dose-threshold result; exceeded the iteration limit before convergence.
